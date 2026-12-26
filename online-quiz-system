@@ -1,0 +1,71 @@
+questions = [
+    {
+        "question": "1. Which language is used for AI?",
+        "options": ["A. Python", "B. HTML", "C. CSS", "D. SQL"],
+        "answer": "A"
+    },
+    {
+        "question": "2. What is the brain of a computer?",
+        "options": ["A. Mouse", "B. CPU", "C. Keyboard", "D. Monitor"],
+        "answer": "B"
+    },
+    {
+        "question": "3. Which is a programming language?",
+        "options": ["A. Python", "B. Google", "C. Windows", "D. Chrome"],
+        "answer": "A"
+    }
+]
+score = 0
+print("--- ONLINE QUIZ APP ---")
+for q in questions:
+    print("\n" + q["question"])
+    for option in q["options"]:
+        print(option)
+    choice = input("Enter your answer: ").upper()
+    if choice == q["answer"]:
+        print("Correct Answer!")
+        score += 1
+    else:
+        print("Wrong Answer!")
+print("\n--- QUIZ RESULT ---")
+print("Total Questions:", len(questions))
+print("Correct Answers:", score)
+print("Wrong Answers:", len(questions) - score)
+print("Your Score:", score, "/", len(questions))
+print("Thank you for playing!")
+
+
+OUTPUT:
+--- ONLINE QUIZ APP ---
+
+1. Which language is used for AI?
+A. Python
+B. HTML
+C. CSS
+D. SQL
+Enter your answer: A
+Correct Answer!
+
+2. What is the brain of a computer?
+A. Mouse
+B. CPU
+C. Keyboard
+D. Monitor
+Enter your answer: B
+Correct Answer!
+
+3. Which is a programming language?
+A. Python
+B. Google
+C. Windows
+D. Chrome
+Enter your answer: C
+Wrong Answer!
+
+--- QUIZ RESULT ---
+Total Questions: 3
+Correct Answers: 2
+Wrong Answers: 1
+Your Score: 2 / 3
+
+Thank you for playing!
